@@ -14,3 +14,7 @@ To customize the way Gossip looks, alter the values inside `gossip_set_style()`.
 
 ## Initiating Dialogue
 To initiate dialogue, simply call the `gossip_start()` function with relevant *Sheet Name* and *Conversation Key* parameters. For instance, if you had a dialogue sheet named "sheet_01", your command might look something like this: `gossip_start("sheet_01", "example_convo");` You can create your own wrapper functions for more specific dialogue scenarios. 
+
+---
+
+**That's it!** That's all it takes to get Gossip running. For more in-depth documentation, please refer to the rest of the wiki. I also urge you to fully understand [Scribble](https://github.com/JujuAdams/Scribble) and all of its use cases, as it is essential to unlocking the full Gossip experience.
