@@ -15,6 +15,10 @@ All of these variables can be altered in the `gossip_set_style()` function, unde
 | `textbox_transition_speed` | real | The speed of the transition animations. |
 | `textbox_proceed_arrow` | sprite | The sprite for the textbox's proceed arrow. |
 | `textbox_proceed_arrow_speed` | real | The animation speed of the textbox's proceed arrow. |
+| `textbox_position` | struct | The position of the textbox. This is the anchor for all other position values. |
+| `textbox_dimensions` | struct | The dimensions of the textbox. |
+| `textbox_padding` | struct | The padding values for inside the textbox. Affects where text is drawn. |
+| `textbox_proceed_arrow_offset` | struct | The offset for the proceed arrow sprite (from bottom-right). |
 
 ## `textbox_typewriter` Parameters
 | Variable | Type | Description |
