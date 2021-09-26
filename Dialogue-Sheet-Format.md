@@ -31,3 +31,12 @@ Maintaining the correct format of a Gossip Dialogue Sheet is important - it allo
 
 ### Question? (Question Flag)
 > Whether this message is a question. Should be denoted as a `Y` or `N`, but in reality, any text will flag this as true. If the current message is a question, the following messages should be blank with the exception of the *Option* and *Go To* fields.
+
+### Option
+> The text for the option that this represents. Please refer to the [Scribble documentation](https://github.com/JujuAdams/Scribble/wiki/Text-Formatting) for instructions on how to use inline commands and format text.
+
+### Go To
+> The conversation key that this option will take the user to if it is selected.
+
+### Commands
+> A free column to do what you'd like, whether it be custom commands, formatting, setting flags, etc. The world is your oyster! 
