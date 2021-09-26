@@ -15,3 +15,8 @@ All of these variables can be altered in the `gossip_set_style()` function, unde
 | `textbox_transition_speed` | real | The speed of the transition animations. |
 | `textbox_proceed_arrow` | sprite | The sprite for the textbox's proceed arrow. |
 | `textbox_proceed_arrow_speed` | real | The animation speed of the textbox's proceed arrow. |
+
+## Textbox Typewriter Parameters
+| Variable | Type | Description |
+| ----------- | ----------- | ----------- |
+| `is_enabled` |  |
