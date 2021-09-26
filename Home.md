@@ -1,1 +1,0 @@
-# Welcome to the Gossip 2 Wiki!
