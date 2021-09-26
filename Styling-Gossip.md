@@ -66,3 +66,18 @@ For `nametag_typewriter`, refer to [Typewriter Parameters](https://github.com/br
 | `portrait_behind` | boolean | Whether the portrait is drawn in front or behind the textbox. |
 | `portrait_speed` | real | The speed of the portrait sprite's animation. |
 | `portrait_offset` | struct | The `x` and `y` offset of the portrait relative to the textbox. |
+
+---
+
+## Portrait Parameters
+| Variable | Type | Description |
+| ----------- | ----------- | ----------- |
+| question_box_font | string | The default font for the question box's body. |
+| question_box_font_color| string | The default color for the question box's body. Note: This value is a string, and not a generic color datatype. |
+| question_box_theme | sprite | The sprite for the question box's theme. |
+| question_box_theme_index | real | The index for the question box's theme sprite. |
+| question_box_location | gossip_question_box_locations | The location for the question box relative to the textbox. |
+| question_box_option_spacing | real | The vertical spacing between each answer in the question box. |
+| question_box_option_arrow | sprite | The sprite for the option arrow inside the question box. |
+| question_box_option_arrow_smooth | boolean | Whether the option arrow smoothly moves between answers. |
+| question_box_option_arrow_speed | real | The speed of the option arrow. Note: only applies if the option arrow is set to smooth. |
