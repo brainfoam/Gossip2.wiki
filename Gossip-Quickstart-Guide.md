@@ -1,6 +1,6 @@
 ## Setting Up Gossip
 
-To initialize the gossip engine, you need to make sure you have `obj_gossip` instantiated in the first room of your game. This object is persistent, so be sure **not to instantiate it more than once throughout the runtime of your game**.
+To initialize the Gossip Engine, you need to make sure you have `obj_gossip` instantiated in the first room of your game. This object is persistent, so be sure **not to instantiate it more than once throughout the runtime of your game**.
 
 ## Importing Dialogue Sheets
 
