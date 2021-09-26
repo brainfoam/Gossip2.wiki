@@ -31,7 +31,7 @@ For `textbox_typewriter`, refer to [Typewriter Parameters](https://github.com/br
 | ----------- | ----------- | ----------- |
 | `nametag_font` | string | The default font for the nametag. |
 | `nametag_font_color` | string | The default color for the nametag. Note: This value is a string, and not a generic color datatype. |
-| `nametag_theme` | sprite | The sprite for the textbox's body. If `textbox_is_tiled` is set to true, this sprite's height and width should be divisible by 3.. |
+| `nametag_theme` | sprite | The sprite for the textbox's body. If `textbox_is_tiled` is set to true, this sprite's height and width should be divisible by 3. |
 | `nametag_theme_index` | real | The index for the nametag theme sprite. |
 | `nametag_is_tiled` | boolean| Whether the nametag sprite is a tiled sprite (3x3). |
 | `nametag_is_fit` | boolean| Whether the nametag is fit to the width of the current message name (only applies to tiled nametag sprites) |
