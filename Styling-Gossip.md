@@ -17,10 +17,10 @@ All of these variables can be altered in the `gossip_set_style()` function, unde
 | `textbox_transition_speed` | real | The speed of the transition animations. |
 | `textbox_proceed_arrow` | sprite | The sprite for the textbox's proceed arrow. |
 | `textbox_proceed_arrow_speed` | real | The animation speed of the textbox's proceed arrow. |
-| `textbox_position` | struct | The position of the textbox. This is the anchor for all other position values. |
-| `textbox_dimensions` | struct | The dimensions of the textbox. |
-| `textbox_padding` | struct | The padding values for inside the textbox. Affects where text is drawn. |
-| `textbox_proceed_arrow_offset` | struct | The offset for the proceed arrow sprite (from bottom-right). |
+| `textbox_position` | struct | The `x` and `y` position of the textbox. This is the anchor for all other position values. |
+| `textbox_dimensions` | struct | The `width` and `height` of the textbox. |
+| `textbox_padding` | struct | The padding values for inside the textbox (`left`, `top`, `right`, `bottom`). Affects where text is drawn. |
+| `textbox_proceed_arrow_offset` | struct | The `x` and `y` offset for the proceed arrow sprite (from bottom-right). |
 
 For `textbox_typewriter`, refer to [Typewriter Parameters](https://github.com/brainfoam/Gossip2/wiki/Styling-Gossip#typewriter-parameters).
 
@@ -37,6 +37,9 @@ For `textbox_typewriter`, refer to [Typewriter Parameters](https://github.com/br
 | `nametag_is_fit` | boolean| Whether the nametag is fit to the width of the current message name (only applies to tiled nametag sprites) |
 | `nametag_min_width` | real | The minimum width for fit nametag sprites. |
 | `draw_nametag` | boolean| Whether the nametag sprite is drawn at all. |
+| `nametag_offset` | struct | The `x` and `y` offset of the nametag relative to the textbox. |
+| `nametag_dimensions` | struct | The `width` and `height` of the nametag. Note: width is irrelevant if nametag is fit. |
+| `nametag_padding` | struct | The padding values for inside the nametag (`left`, `top`, `right`, `bottom`) |
 
 For `nametag_typewriter`, refer to [Typewriter Parameters](https://github.com/brainfoam/Gossip2/wiki/Styling-Gossip#typewriter-parameters).
 
@@ -50,7 +53,16 @@ For `nametag_typewriter`, refer to [Typewriter Parameters](https://github.com/br
 | `speedup` | real | The multiplier for the speed of the typewriter when holding the speed-up input. |
 | `smoothness` | real | [How smoothly the text fades in](https://github.com/JujuAdams/Scribble/wiki/scribble()-Methods#typewriter_inspeed-smoothness). |
 | `ease.ease_method` | [SCRIBBLE_EASE](https://github.com/JujuAdams/Scribble/wiki/scribble()-Methods#typewriter_easeeasemethod-dx-dy-xscale-yscale-rotation-alphaduration) | [The ease function for character animations](https://github.com/JujuAdams/Scribble/wiki/scribble()-Methods#typewriter_easeeasemethod-dx-dy-xscale-yscale-rotation-alphaduration). |
-| `ease.offset` | struct | [The (relative) starting x & y offset for each character](https://github.com/JujuAdams/Scribble/wiki/scribble()-Methods#typewriter_easeeasemethod-dx-dy-xscale-yscale-rotation-alphaduration). |
-| `ease.scale` | struct | [The (relative) starting x & y scale for each character](https://github.com/JujuAdams/Scribble/wiki/scribble()-Methods#typewriter_easeeasemethod-dx-dy-xscale-yscale-rotation-alphaduration). |
+| `ease.offset` | struct | [The (relative) starting `x` & `y` offset for each character](https://github.com/JujuAdams/Scribble/wiki/scribble()-Methods#typewriter_easeeasemethod-dx-dy-xscale-yscale-rotation-alphaduration). |
+| `ease.scale` | struct | [The (relative) starting `x` & `y` scale for each character](https://github.com/JujuAdams/Scribble/wiki/scribble()-Methods#typewriter_easeeasemethod-dx-dy-xscale-yscale-rotation-alphaduration). |
 | `ease.rotation` | real | [The starting rotation for each character](https://github.com/JujuAdams/Scribble/wiki/scribble()-Methods#typewriter_easeeasemethod-dx-dy-xscale-yscale-rotation-alphaduration). |
 | `ease.alpha_duration` | real | [Controls how characters fade in with alpha blending](https://github.com/JujuAdams/Scribble/wiki/scribble()-Methods#typewriter_easeeasemethod-dx-dy-xscale-yscale-rotation-alphaduration). |
+
+--- 
+
+## Portrait Parameters
+| Variable | Type | Description |
+| ----------- | ----------- | ----------- |
+| `portrait_behind` | boolean | Whether the portrait is drawn in front or behind the textbox. |
+| `portrait_speed` | real | The speed of the portrait sprite's animation. |
+| `portrait_offset` | struct | The `x` and `y` offset of the portrait relative to the textbox. |
