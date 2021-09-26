@@ -4,7 +4,7 @@ To initialize the gossip engine, you need to make sure you have `obj_gossip` ins
 
 ## Importing Dialogue Sheets
 
-To import a dialogue sheet, include the .csv file in the project's **included files.** You'll also want to add the file to the `gossip_scan_dialogue_sheets()` function under the customization folder inside Gossip. That's it! As long as your file follows proper formatting, Gossip will read your dialogue sheets and parse all of its data upon game launch.
+To import a dialogue sheet, include the .csv file in the project's **included files.** You'll also want to add the file name to the `gossip_scan_dialogue_sheets()` function under the customization folder inside Gossip. That's it! As long as your file follows proper formatting, Gossip will read your dialogue sheets and parse all of its data upon game launch.
 
 ## Importing Custom Fonts
 For importing fonts, please refer to the [Scribble documentation](https://github.com/JujuAdams/Scribble/wiki/Setting-Up#how-do-i-set-up-scribble) on how to set up Scribble fonts.
