@@ -1,3 +1,4 @@
+## `gossip_start()`
 ### `gossip_start(dialogue_sheet, conversation_key)`
 | parameter | type | description |
 | --------- | ---- | ----------- |
