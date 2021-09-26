@@ -12,7 +12,7 @@ Maintaining the correct format of a Gossip Dialogue Sheet is important - it allo
 - Commands
 
 ### Conversation Key
-> This is a unique identifier for a conversation that you will refer to inside of Gamemaker. To start a gossip message, for instance, the `gossip_start()` requires two parameters - a sheet name, and a *conversation key*. The conversation key allows gossip to point to this exact message, and extract data from here on.
+> This is a unique identifier for a conversation that you will refer to inside of Gamemaker. To start a Gossip message, for instance, the `gossip_start()` requires two parameters - a sheet name, and a *conversation key*. The conversation key allows Gossip to point to this exact message, and extract data from here on.
 
 ### Name
 > The name that will display inside of the textbox's nametag.
