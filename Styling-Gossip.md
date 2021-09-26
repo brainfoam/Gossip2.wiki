@@ -27,7 +27,7 @@ All of these variables can be altered in the `gossip_set_style()` function, unde
 | `speed` | real | [The speed of the typewriter](https://github.com/JujuAdams/Scribble/wiki/scribble()-Methods#typewriter_inspeed-smoothness). |
 | `speedup` | real | The multiplier for the speed of the typewriter when holding the speed-up input. |
 | `smoothness` | real | [How smoothly the text fades in](https://github.com/JujuAdams/Scribble/wiki/scribble()-Methods#typewriter_inspeed-smoothness). |
-| `ease.ease_method` | SCRIBBLE_EASE | [The ease function for character animations](https://github.com/JujuAdams/Scribble/wiki/scribble()-Methods#typewriter_easeeasemethod-dx-dy-xscale-yscale-rotation-alphaduration). |
+| `ease.ease_method` | [SCRIBBLE_EASE](textbox_proceed_arrow_offset) | [The ease function for character animations](https://github.com/JujuAdams/Scribble/wiki/scribble()-Methods#typewriter_easeeasemethod-dx-dy-xscale-yscale-rotation-alphaduration). |
 | `ease.offset` | struct | [The (relative) starting x & y offset for each character.](https://github.com/JujuAdams/Scribble/wiki/scribble()-Methods#typewriter_easeeasemethod-dx-dy-xscale-yscale-rotation-alphaduration). |
 | `ease.scale` | struct | [The (relative) starting x & y scale for each character](https://github.com/JujuAdams/Scribble/wiki/scribble()-Methods#typewriter_easeeasemethod-dx-dy-xscale-yscale-rotation-alphaduration). |
 | `rotation` | real | [The starting rotation for each character](https://github.com/JujuAdams/Scribble/wiki/scribble()-Methods#typewriter_inspeed-smoothness). |
