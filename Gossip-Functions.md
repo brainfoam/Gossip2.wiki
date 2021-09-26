@@ -1,5 +1,5 @@
 ## `gossip_start`
-Syntax: **`gossip_start(dialogue_sheet, conversation_key)`**
+**Syntax: `gossip_start(dialogue_sheet, conversation_key)`**
 | parameter | type | description |
 | --------- | ---- | ----------- |
 | `dialogue_sheet` | string | The name of the dialogue sheet to grab a message from. |
