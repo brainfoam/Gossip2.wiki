@@ -8,3 +8,6 @@ To import a dialogue sheet, include the .csv file in the project's **included fi
 
 ## Importing Custom Fonts
 For importing fonts, please refer to the [Scribble documentation](https://github.com/JujuAdams/Scribble/wiki/Setting-Up#how-do-i-set-up-scribble) on how to set up Scribble fonts.
+
+## Customizing Gossip
+To customize the way Gossip looks, alter the values inside `gossip_set_style()`. Please note that this function is only run once upon initialization.
