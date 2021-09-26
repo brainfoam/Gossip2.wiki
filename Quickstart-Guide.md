@@ -17,4 +17,4 @@ To initiate dialogue, simply call the `gossip_start()` function with relevant *S
 
 ---
 
-**That's it!** That's all it takes to get Gossip running at a very basic level. For more in-depth documentation, please refer to the rest of the wiki. I also urge you to fully understand [Scribble](https://github.com/JujuAdams/Scribble) and all of its use cases, as it is essential to unlocking the full Gossip experience.
+**That's it!** That's all it takes to get Gossip running at a very basic level. For more in-depth documentation, please refer to the rest of the wiki. I also urge you to fully understand [Scribble](https://github.com/JujuAdams/Scribble) and all of its use cases, as it is essential to unlocking the full potential of Gossip.
