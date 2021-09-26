@@ -1,7 +1,7 @@
 All of these parameters can be altered in the `gossip_set_style()` function, under the Customization folder in Gossip.
 
 ## Textbox Parameters
-| Parameter | Data Type | Description |
+| Parameter | Type | Description |
 | ----------- | ----------- | ----------- |
 | `textbox_font` | string | The default font for the textbox's main text body. |
 | `textbox_font_color` | string | The default color for the textbox's main text body. Note: This value is a string, and not a generic color datatype.|
