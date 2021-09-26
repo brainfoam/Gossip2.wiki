@@ -23,3 +23,4 @@ All of these variables can be altered in the `gossip_set_style()` function, unde
 | `speed` | real | [The speed of the typewriter](https://github.com/JujuAdams/Scribble/wiki/scribble()-Methods#typewriter_inspeed-smoothness). |
 | `speedup` | real | The multiplier for the speed of the typewriter when holding the speed-up input. |
 | `smoothness` | real | [How smoothly the text fades in.](https://github.com/JujuAdams/Scribble/wiki/scribble()-Methods#typewriter_inspeed-smoothness). |
+| `ease.ease_method` | SCRIBBLE_EASE | [The ease function for character animations.](https://github.com/JujuAdams/Scribble/wiki/scribble()-Methods#typewriter_easeeasemethod-dx-dy-xscale-yscale-rotation-alphaduration) |
