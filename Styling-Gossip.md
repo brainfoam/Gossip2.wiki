@@ -19,4 +19,7 @@ All of these variables can be altered in the `gossip_set_style()` function, unde
 ## `textbox_typewriter` Parameters
 | Variable | Type | Description |
 | ----------- | ----------- | ----------- |
-| `is_enabled` | boolean |  |
+| `is_enabled` | boolean | Whether the typewriter is enabled or not. |
+| `speed` | real | [The speed of the typewriter](https://github.com/JujuAdams/Scribble/wiki/scribble()-Methods#typewriter_inspeed-smoothness). |
+| `speedup` | real | The multiplier for the speed of the typewriter when holding the speed-up input. |
+| `smoothness` | real | [How smoothly the text fades in.](https://github.com/JujuAdams/Scribble/wiki/scribble()-Methods#typewriter_inspeed-smoothness). |
