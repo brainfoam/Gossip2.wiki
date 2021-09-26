@@ -22,18 +22,7 @@ All of these variables can be altered in the `gossip_set_style()` function, unde
 | `textbox_padding` | struct | The padding values for inside the textbox. Affects where text is drawn. |
 | `textbox_proceed_arrow_offset` | struct | The offset for the proceed arrow sprite (from bottom-right). |
 
-## `textbox_typewriter` Parameters
-| Variable | Type | Description |
-| ----------- | ----------- | ----------- |
-| `is_enabled` | boolean | Whether the typewriter is enabled or not. |
-| `speed` | real | [The speed of the typewriter](https://github.com/JujuAdams/Scribble/wiki/scribble()-Methods#typewriter_inspeed-smoothness). |
-| `speedup` | real | The multiplier for the speed of the typewriter when holding the speed-up input. |
-| `smoothness` | real | [How smoothly the text fades in](https://github.com/JujuAdams/Scribble/wiki/scribble()-Methods#typewriter_inspeed-smoothness). |
-| `ease.ease_method` | [SCRIBBLE_EASE](https://github.com/JujuAdams/Scribble/wiki/scribble()-Methods#typewriter_easeeasemethod-dx-dy-xscale-yscale-rotation-alphaduration) | [The ease function for character animations](https://github.com/JujuAdams/Scribble/wiki/scribble()-Methods#typewriter_easeeasemethod-dx-dy-xscale-yscale-rotation-alphaduration). |
-| `ease.offset` | struct | [The (relative) starting x & y offset for each character](https://github.com/JujuAdams/Scribble/wiki/scribble()-Methods#typewriter_easeeasemethod-dx-dy-xscale-yscale-rotation-alphaduration). |
-| `ease.scale` | struct | [The (relative) starting x & y scale for each character](https://github.com/JujuAdams/Scribble/wiki/scribble()-Methods#typewriter_easeeasemethod-dx-dy-xscale-yscale-rotation-alphaduration). |
-| `rotation` | real | [The starting rotation for each character](https://github.com/JujuAdams/Scribble/wiki/scribble()-Methods#typewriter_easeeasemethod-dx-dy-xscale-yscale-rotation-alphaduration). |
-| `alpha_duration` | real | [Controls how characters fade in with alpha blending](https://github.com/JujuAdams/Scribble/wiki/scribble()-Methods#typewriter_easeeasemethod-dx-dy-xscale-yscale-rotation-alphaduration). |
+For `textbox_typewriter`, refer to []().
 
 ---
 
@@ -48,3 +37,20 @@ All of these variables can be altered in the `gossip_set_style()` function, unde
 | `nametag_is_fit` | boolean| Whether the nametag is fit to the width of the current message name (only applies to tiled nametag sprites) |
 | `nametag_min_width` | real | The minimum width for fit nametag sprites. |
 | `draw_nametag` | boolean| Whether the nametag sprite is drawn at all. |
+
+For `nametag_typewriter`, refer to []().
+
+--- 
+
+## Typewriter Parameters
+| Variable | Type | Description |
+| ----------- | ----------- | ----------- |
+| `is_enabled` | boolean | Whether the typewriter is enabled or not. |
+| `speed` | real | [The speed of the typewriter](https://github.com/JujuAdams/Scribble/wiki/scribble()-Methods#typewriter_inspeed-smoothness). |
+| `speedup` | real | The multiplier for the speed of the typewriter when holding the speed-up input. |
+| `smoothness` | real | [How smoothly the text fades in](https://github.com/JujuAdams/Scribble/wiki/scribble()-Methods#typewriter_inspeed-smoothness). |
+| `ease.ease_method` | [SCRIBBLE_EASE](https://github.com/JujuAdams/Scribble/wiki/scribble()-Methods#typewriter_easeeasemethod-dx-dy-xscale-yscale-rotation-alphaduration) | [The ease function for character animations](https://github.com/JujuAdams/Scribble/wiki/scribble()-Methods#typewriter_easeeasemethod-dx-dy-xscale-yscale-rotation-alphaduration). |
+| `ease.offset` | struct | [The (relative) starting x & y offset for each character](https://github.com/JujuAdams/Scribble/wiki/scribble()-Methods#typewriter_easeeasemethod-dx-dy-xscale-yscale-rotation-alphaduration). |
+| `ease.scale` | struct | [The (relative) starting x & y scale for each character](https://github.com/JujuAdams/Scribble/wiki/scribble()-Methods#typewriter_easeeasemethod-dx-dy-xscale-yscale-rotation-alphaduration). |
+| `rotation` | real | [The starting rotation for each character](https://github.com/JujuAdams/Scribble/wiki/scribble()-Methods#typewriter_easeeasemethod-dx-dy-xscale-yscale-rotation-alphaduration). |
+| `alpha_duration` | real | [Controls how characters fade in with alpha blending](https://github.com/JujuAdams/Scribble/wiki/scribble()-Methods#typewriter_easeeasemethod-dx-dy-xscale-yscale-rotation-alphaduration). |
