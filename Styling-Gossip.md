@@ -2,7 +2,7 @@ All of these variables can be altered in the `gossip_set_style()` function, unde
 
 ---
 
-## Textbox Parameters
+## Textbox Variables
 | Variable | Type | Description |
 | ----------- | ----------- | ----------- |
 | `textbox_font` | string | The default font for the textbox's main text body. |
@@ -22,11 +22,11 @@ All of these variables can be altered in the `gossip_set_style()` function, unde
 | `textbox_padding` | struct | The padding values for inside the textbox (`left`, `top`, `right`, `bottom`). Affects where text is drawn. |
 | `textbox_proceed_arrow_offset` | struct | The `x` and `y` offset for the proceed arrow sprite (from bottom-right). |
 
-For `textbox_typewriter`, refer to [Typewriter Parameters](https://github.com/brainfoam/Gossip2/wiki/Styling-Gossip#typewriter-parameters).
+For `textbox_typewriter`, refer to [Typewriter Variables](https://github.com/brainfoam/Gossip2/wiki/Styling-Gossip#typewriter-parameters).
 
 ---
 
-## Nametag Parameters
+## Nametag Variables
 | Variable | Type | Description |
 | ----------- | ----------- | ----------- |
 | `nametag_font` | string | The default font for the nametag. |
@@ -41,11 +41,11 @@ For `textbox_typewriter`, refer to [Typewriter Parameters](https://github.com/br
 | `nametag_dimensions` | struct | The `width` and `height` of the nametag. Note: width is irrelevant if nametag is fit. |
 | `nametag_padding` | struct | The padding values for inside the nametag (`left`, `top`, `right`, `bottom`) |
 
-For `nametag_typewriter`, refer to [Typewriter Parameters](https://github.com/brainfoam/Gossip2/wiki/Styling-Gossip#typewriter-parameters).
+For `nametag_typewriter`, refer to [Typewriter Variables](https://github.com/brainfoam/Gossip2/wiki/Styling-Gossip#typewriter-parameters).
 
 --- 
 
-## Typewriter Parameters
+## Typewriter Variables
 | Variable | Type | Description |
 | ----------- | ----------- | ----------- |
 | `is_enabled` | boolean | Whether the typewriter is enabled or not. |
@@ -60,7 +60,7 @@ For `nametag_typewriter`, refer to [Typewriter Parameters](https://github.com/br
 
 --- 
 
-## Portrait Parameters
+## Portrait Variables
 | Variable | Type | Description |
 | ----------- | ----------- | ----------- |
 | `portrait_behind` | boolean | Whether the portrait is drawn in front or behind the textbox. |
@@ -69,7 +69,7 @@ For `nametag_typewriter`, refer to [Typewriter Parameters](https://github.com/br
 
 ---
 
-## Question Box Parameters
+## Question Box Variables
 | Variable | Type | Description |
 | ----------- | ----------- | ----------- |
 | question_box_font | string | The default font for the question box's body. |
