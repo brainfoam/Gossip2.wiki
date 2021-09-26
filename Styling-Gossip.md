@@ -69,7 +69,7 @@ For `nametag_typewriter`, refer to [Typewriter Parameters](https://github.com/br
 
 ---
 
-## Portrait Parameters
+## Question Box Parameters
 | Variable | Type | Description |
 | ----------- | ----------- | ----------- |
 | question_box_font | string | The default font for the question box's body. |
