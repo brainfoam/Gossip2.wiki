@@ -10,7 +10,7 @@ All of these variables can be altered in the `gossip_set_style()` function, unde
 | `textbox_line_height` | real | The vertical spacing between lines in the textbox's main text body. |
 | `textbox_theme` | sprite | The sprite for the textbox's body. If `textbox_is_tiled` is set to true, this sprite's height and width should be divisible by 3. |
 | `textbox_theme_index` | real | The index for the textbox theme sprite. |
-| `textbox_is_tiled` | boolean | Whether the textbox sprite is a tiled sprite (3x3) |
+| `textbox_is_tiled` | boolean | Whether the textbox sprite is a tiled sprite (3x3). |
 | `draw_textbox` | boolean | Whether the textbox sprite is drawn at all. |
 | `textbox_transition_in` | gossip_transitions | The type of transition for the opening animation. |
 | `textbox_transition_out` | gossip_transitions | The type of transition for the closing animation. |
@@ -42,4 +42,9 @@ All of these variables can be altered in the `gossip_set_style()` function, unde
 | ----------- | ----------- | ----------- |
 | `nametag_font` | string | The default font for the nametag. |
 | `nametag_font_color` | string | The default color for the nametag. Note: This value is a string, and not a generic color datatype. |
-| `nametag_theme` | string | The sprite for the textbox's body. If `textbox_is_tiled` is set to true, this sprite's height and width should be divisible by 3.. |
+| `nametag_theme` | sprite | The sprite for the textbox's body. If `textbox_is_tiled` is set to true, this sprite's height and width should be divisible by 3.. |
+| `nametag_theme_index` | real | The index for the nametag theme sprite. |
+| `nametag_is_tiled` | boolean| Whether the nametag sprite is a tiled sprite (3x3). |
+| `nametag_is_fit` | boolean| Whether the nametag is fit to the width of the current message name (only applies to tiled nametag sprites) |
+| `nametag_min_width` | real | The minimum width for fit nametag sprites. |
+| `draw_nametag` | boolean| Whether the nametag sprite is drawn at all. |
