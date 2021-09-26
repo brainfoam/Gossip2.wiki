@@ -36,3 +36,10 @@ All of these variables can be altered in the `gossip_set_style()` function, unde
 | `alpha_duration` | real | [Controls how characters fade in with alpha blending.](https://github.com/JujuAdams/Scribble/wiki/scribble()-Methods#typewriter_easeeasemethod-dx-dy-xscale-yscale-rotation-alphaduration). |
 
 ---
+
+## Nametag Parameters
+| Variable | Type | Description |
+| ----------- | ----------- | ----------- |
+| `nametag_font` | string | The default font for the nametag. |
+| `nametag_font_color` | string | The default color for the nametag. Note: This value is a string, and not a generic color datatype. |
+| `nametag_theme` | string | The sprite for the textbox's body. If `textbox_is_tiled` is set to true, this sprite's height and width should be divisible by 3.. |
