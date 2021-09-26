@@ -22,7 +22,7 @@ All of these variables can be altered in the `gossip_set_style()` function, unde
 | `textbox_padding` | struct | The padding values for inside the textbox. Affects where text is drawn. |
 | `textbox_proceed_arrow_offset` | struct | The offset for the proceed arrow sprite (from bottom-right). |
 
-For `textbox_typewriter`, refer to []().
+For `textbox_typewriter`, refer to [Typewriter Parameters](https://github.com/brainfoam/Gossip2/wiki/Styling-Gossip#typewriter-parameters).
 
 ---
 
@@ -38,7 +38,7 @@ For `textbox_typewriter`, refer to []().
 | `nametag_min_width` | real | The minimum width for fit nametag sprites. |
 | `draw_nametag` | boolean| Whether the nametag sprite is drawn at all. |
 
-For `nametag_typewriter`, refer to []().
+For `nametag_typewriter`, refer to [Typewriter Parameters](https://github.com/brainfoam/Gossip2/wiki/Styling-Gossip#typewriter-parameters).
 
 --- 
 
