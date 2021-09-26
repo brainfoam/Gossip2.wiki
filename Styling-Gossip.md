@@ -1,5 +1,7 @@
 All of these variables can be altered in the `gossip_set_style()` function, under the Customization folder in Gossip.
 
+---
+
 ## Textbox Parameters
 | Variable | Type | Description |
 | ----------- | ----------- | ----------- |
