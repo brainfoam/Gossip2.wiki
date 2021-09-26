@@ -1,0 +1,1 @@
+All of these parameters can be altered in the `gossip_set_style()` function, under the Customization folder in Gossip.
