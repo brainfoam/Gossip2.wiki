@@ -32,3 +32,5 @@ All of these variables can be altered in the `gossip_set_style()` function, unde
 | `ease.scale` | struct | [The (relative) starting x & y scale for each character](https://github.com/JujuAdams/Scribble/wiki/scribble()-Methods#typewriter_easeeasemethod-dx-dy-xscale-yscale-rotation-alphaduration). |
 | `rotation` | real | [The starting rotation for each character](https://github.com/JujuAdams/Scribble/wiki/scribble()-Methods#typewriter_easeeasemethod-dx-dy-xscale-yscale-rotation-alphaduration). |
 | `alpha_duration` | real | [Controls how characters fade in with alpha blending.](https://github.com/JujuAdams/Scribble/wiki/scribble()-Methods#typewriter_easeeasemethod-dx-dy-xscale-yscale-rotation-alphaduration). |
+
+---
