@@ -1,4 +1,6 @@
-Maintaining the correct format of a Gossip Dialogue Sheet is important - it allows the engine to parse the sheet properly and turn it into usable data for your game. An example dialogue sheet can be found [here.](https://pastebin.com/u8e9dhRn) The order of a dialogue sheet's columns are as follows:
+[Example dialogue sheet](https://docs.google.com/spreadsheets/d/1gAZwuCtlhnMVJf3fDDgwrsHR5tsM3HkzIbIFleCGpsY/edit?usp=sharing)
+
+Maintaining the correct format of a Gossip Dialogue Sheet is important - it allows the engine to parse the sheet properly and turn it into usable data for your game. The order of a dialogue sheet's columns are as follows:
 
 - Conversation Key
 - Name
