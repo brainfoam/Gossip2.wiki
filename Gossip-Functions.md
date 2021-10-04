@@ -12,6 +12,7 @@
 The main function of Gossip, and in reality, the only function for Gossip you should be calling outside of more custom implementations. This function takes a `dialogue_sheet` and `conversation_key`, grabs the data for the message, and initializes the textbox. Note: Running this function will initialize dialogue whether the textbox is currently open or not, so in essence, conversations can interrupt one another.
 
 **`gossip_end`**
+
 **Syntax: `gossip_end()`**
 | parameter | type | description |
 | --------- | ---- | ----------- |
@@ -20,6 +21,7 @@ The main function of Gossip, and in reality, the only function for Gossip you sh
 Ends the current message, and completes the entire dialogue sequence.
 
 **`gossip_get_empty_message`**
+
 **Syntax: `gossip_get_empty_message()`**
 | parameter | type | description |
 | --------- | ---- | ----------- |
@@ -28,6 +30,7 @@ Ends the current message, and completes the entire dialogue sequence.
 Returns an dialogue struct containing keys for dialogue variables, but no parameters. Used to construct the Gossip controller's `current_message` object.
 
 **`gossip_get_message_from_conversation_key`**
+
 **Syntax: `gossip_get_message_from_conversation_key(sheet_name, conversation_key)`**
 | parameter | type | description |
 | --------- | ---- | ----------- |
@@ -38,6 +41,7 @@ Returns an dialogue struct containing keys for dialogue variables, but no parame
 Retrieves message data given a sheet name and conversation key. 
 
 **`gossip_get_message_from_row_number`**
+
 **Syntax: `gossip_get_message_from_row_number(sheet_index, row_number)`**
 | parameter | type | description |
 | --------- | ---- | ----------- |
@@ -48,6 +52,7 @@ Retrieves message data given a sheet name and conversation key.
 Retrieves message data given a sheet index and row number. Implemented purely for engine-specific purposes.
 
 **`gossip_message_changed`**
+
 **Syntax: `gossip_message_changed()`**
 | parameter | type | description |
 | --------- | ---- | ----------- |
@@ -56,6 +61,7 @@ Retrieves message data given a sheet index and row number. Implemented purely fo
 Executed when the dialogue inside the textbox has changed, due to input or otherwise.
 
 **`gossip_proceed`**
+
 **Syntax: `gossip_proceed()`**
 | parameter | type | description |
 | --------- | ---- | ----------- |
@@ -64,6 +70,7 @@ Executed when the dialogue inside the textbox has changed, due to input or other
 Proceeds the dialogue and sets the `current_message` variable to the next message.
 
 **`gossip_select_choice`**
+
 **Syntax: `gossip_select_choice(choice_index)`**
 | parameter | type | description |
 | --------- | ---- | ----------- |
@@ -73,6 +80,7 @@ Proceeds the dialogue and sets the `current_message` variable to the next messag
 Proceeds the dialogue in the direction of the choice the user makes in the question box.
 
 **`gossip_sheet_index_to_name`**
+
 **Syntax: `gossip_sheet_index_to_name(sheet_index)`**
 | parameter | type | description |
 | --------- | ---- | ----------- |
@@ -84,6 +92,7 @@ Finds the name of a dialogue sheet given its index in the lookup table. Implemen
 # Drawing
 
 **`gossip_draw_window`**
+
 **Syntax: `gossip_draw_window(x_pos, y_pos, width, height, theme, theme_index)`**
 | parameter | type | description |
 | --------- | ---- | ----------- |
@@ -100,6 +109,7 @@ Draws a tiled window on the screen. If the given height and width are less than 
 # Helpers
 
 **`__bracket`**
+
 **Syntax: `__bracket(str)`**
 | parameter | type | description |
 | --------- | ---- | ----------- |
@@ -109,6 +119,7 @@ Draws a tiled window on the screen. If the given height and width are less than 
 Encases a string in brackets.
 
 **`__lerp_snap`**
+
 **Syntax: `__lerp_snap(from, to, lerp_amt)`**
 | parameter | type | description |
 | --------- | ---- | ----------- |
@@ -120,6 +131,7 @@ Encases a string in brackets.
 Like a normal `lerp()` function, except it takes into account a threshold of .01 to snap graphics in place and move along state machines.
 
 **`__string_array_to_asset_array()`**
+
 **Syntax: `__string_array_to_asset_array(strarr)`**
 | parameter | type | description |
 | --------- | ---- | ----------- |
@@ -129,6 +141,7 @@ Like a normal `lerp()` function, except it takes into account a threshold of .01
 Turns an array of asset names into an array of their respective assets.
 
 **`__string_clean()`**
+
 **Syntax: `__string_clean(str)`**
 | parameter | type | description |
 | --------- | ---- | ----------- |
@@ -138,6 +151,7 @@ Turns an array of asset names into an array of their respective assets.
 Turns a string with scribble commands into a clean string, free from any formatting or in-line bracket operations. ex: `__string_clean("Hello, [c_red]how are you?[/c]);` -> returns `"Hello, how are you?"`
 
 **`__string_split()`**
+
 **Syntax: `__string_split(str)`**
 | parameter | type | description |
 | --------- | ---- | ----------- |
@@ -149,6 +163,7 @@ Splits a string into an array of strings, using `,` as a delimiter.
 # Input
 
 **`gossip_process_input()`**
+
 **Syntax: `gossip_process_input()`**
 | parameter | type | description |
 | --------- | ---- | ----------- |
@@ -160,6 +175,7 @@ Process input every frame when gossip is running. Change your controls here.
 # Setup
 
 **`gossip_reset_textbox_typewriter()`**
+
 **Syntax: `gossip_reset_textbox_typewriter()`**
 | parameter | type | description |
 | --------- | ---- | ----------- |
@@ -168,6 +184,7 @@ Process input every frame when gossip is running. Change your controls here.
 Resets textbox variables when transitioning between states. 
 
 **`gossip_scan_dialogue_sheet(sheet_name)`**
+
 **Syntax: `gossip_scan_dialogue_sheet()`**
 | parameter | type | description |
 | --------- | ---- | ----------- |
@@ -179,6 +196,7 @@ Scans a dialogue sheet from included files, and adds it to the gossip registry.
 # Transitions
 
 **`gossip_init_transition()`**
+
 **Syntax: `gossip_init_transition()`**
 | parameter | type | description |
 | --------- | ---- | ----------- |
@@ -188,6 +206,7 @@ Initializes the transitions that gossip uses. This is run only once when the tex
 
 
 **`gossip_transition_in()`**
+
 **Syntax: `gossip_transition_in()`**
 | parameter | type | description |
 | --------- | ---- | ----------- |
@@ -196,6 +215,7 @@ Initializes the transitions that gossip uses. This is run only once when the tex
 The transition code for transitioning the textbox in. The transition is not finished until the `done` variable is declared `true`.
 
 **`gossip_transition_out()`**
+
 **Syntax: `gossip_transition_out()`**
 | parameter | type | description |
 | --------- | ---- | ----------- |
