@@ -2,7 +2,7 @@ All of these variables can be altered in the `gossip_set_style()` function, unde
 
 ---
 
-## Textbox Variables
+# Textbox Variables
 | Variable | Type | Description |
 | ----------- | ----------- | ----------- |
 | `textbox_font` | string | The default font for the textbox's main text body. |
@@ -26,7 +26,7 @@ For `textbox_typewriter`, refer to [Typewriter Variables](https://github.com/bra
 
 ---
 
-## Nametag Variables
+# Nametag Variables
 | Variable | Type | Description |
 | ----------- | ----------- | ----------- |
 | `nametag_font` | string | The default font for the nametag. |
@@ -45,7 +45,7 @@ For `nametag_typewriter`, refer to [Typewriter Variables](https://github.com/bra
 
 --- 
 
-## Typewriter Variables
+# Typewriter Variables
 | Variable | Type | Description |
 | ----------- | ----------- | ----------- |
 | `is_enabled` | boolean | Whether the typewriter is enabled or not. |
@@ -60,7 +60,7 @@ For `nametag_typewriter`, refer to [Typewriter Variables](https://github.com/bra
 
 --- 
 
-## Portrait Variables
+# Portrait Variables
 | Variable | Type | Description |
 | ----------- | ----------- | ----------- |
 | `portrait_behind` | boolean | Whether the portrait is drawn in front or behind the textbox. |
@@ -69,7 +69,7 @@ For `nametag_typewriter`, refer to [Typewriter Variables](https://github.com/bra
 
 ---
 
-## Question Box Variables
+# Question Box Variables
 | Variable | Type | Description |
 | ----------- | ----------- | ----------- |
 | question_box_font | string | The default font for the question box's body. |
