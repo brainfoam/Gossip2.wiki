@@ -24,6 +24,8 @@ The main function of Gossip, and in reality, the only function for Gossip you sh
 
 Ends the current message, and completes the entire dialogue sequence.
 
+***
+
 **`gossip_get_empty_message`**
 
 **Syntax: `gossip_get_empty_message()`**
@@ -32,6 +34,8 @@ Ends the current message, and completes the entire dialogue sequence.
 > Returns: An empty message struct
 
 Returns an dialogue struct containing keys for dialogue variables, but no parameters. Used to construct the Gossip controller's `current_message` object.
+
+***
 
 **`gossip_get_message_from_conversation_key`**
 
@@ -44,6 +48,8 @@ Returns an dialogue struct containing keys for dialogue variables, but no parame
 
 Retrieves message data given a sheet name and conversation key. 
 
+***
+
 **`gossip_get_message_from_row_number`**
 
 **Syntax: `gossip_get_message_from_row_number(sheet_index, row_number)`**
@@ -55,6 +61,8 @@ Retrieves message data given a sheet name and conversation key.
 
 Retrieves message data given a sheet index and row number. Implemented purely for engine-specific purposes.
 
+***
+
 **`gossip_message_changed`**
 
 **Syntax: `gossip_message_changed()`**
@@ -64,6 +72,8 @@ Retrieves message data given a sheet index and row number. Implemented purely fo
 
 Executed when the dialogue inside the textbox has changed, due to input or otherwise.
 
+***
+
 **`gossip_proceed`**
 
 **Syntax: `gossip_proceed()`**
@@ -72,6 +82,8 @@ Executed when the dialogue inside the textbox has changed, due to input or other
 > Returns: Nothing
 
 Proceeds the dialogue and sets the `current_message` variable to the next message.
+
+***
 
 **`gossip_select_choice`**
 
@@ -83,6 +95,8 @@ Proceeds the dialogue and sets the `current_message` variable to the next messag
 
 Proceeds the dialogue in the direction of the choice the user makes in the question box.
 
+***
+
 **`gossip_sheet_index_to_name`**
 
 **Syntax: `gossip_sheet_index_to_name(sheet_index)`**
@@ -92,6 +106,8 @@ Proceeds the dialogue in the direction of the choice the user makes in the quest
 > Returns: The name of the dialogue sheet
 
 Finds the name of a dialogue sheet given its index in the lookup table. Implemented purely for engine-specific purposes.
+
+***
 
 # Drawing
 
@@ -110,6 +126,8 @@ Finds the name of a dialogue sheet given its index in the lookup table. Implemen
 
 Draws a tiled window on the screen. If the given height and width are less than 2/3rd's of the sprite's width or height, they are locked to that value. 
 
+***
+
 # Helpers
 
 **`__bracket`**
@@ -121,6 +139,8 @@ Draws a tiled window on the screen. If the given height and width are less than 
 > Returns: The string parameter encased in brackets
 
 Encases a string in brackets.
+
+***
 
 **`__lerp_snap`**
 
@@ -134,6 +154,8 @@ Encases a string in brackets.
 
 Like a normal `lerp()` function, except it takes into account a threshold of .01 to snap graphics in place and move along state machines.
 
+***
+
 **`__string_array_to_asset_array()`**
 
 **Syntax: `__string_array_to_asset_array(strarr)`**
@@ -143,6 +165,8 @@ Like a normal `lerp()` function, except it takes into account a threshold of .01
 > Returns: An array of assets
 
 Turns an array of asset names into an array of their respective assets.
+
+***
 
 **`__string_clean()`**
 
@@ -154,6 +178,8 @@ Turns an array of asset names into an array of their respective assets.
 
 Turns a string with scribble commands into a clean string, free from any formatting or in-line bracket operations. ex: `__string_clean("Hello, [c_red]how are you?[/c]);` -> returns `"Hello, how are you?"`
 
+***
+
 **`__string_split()`**
 
 **Syntax: `__string_split(str)`**
@@ -163,6 +189,8 @@ Turns a string with scribble commands into a clean string, free from any formatt
 > Returns: An array of strings
 
 Splits a string into an array of strings, using `,` as a delimiter. 
+
+***
 
 # Input
 
@@ -175,6 +203,7 @@ Splits a string into an array of strings, using `,` as a delimiter.
 
 Process input every frame when gossip is running. Change your controls here.
 
+***
 
 # Setup
 
@@ -187,6 +216,8 @@ Process input every frame when gossip is running. Change your controls here.
 
 Resets textbox variables when transitioning between states. 
 
+***
+
 **`gossip_scan_dialogue_sheet(sheet_name)`**
 
 **Syntax: `gossip_scan_dialogue_sheet()`**
@@ -196,6 +227,8 @@ Resets textbox variables when transitioning between states.
 > Returns: Nothing
 
 Scans a dialogue sheet from included files, and adds it to the gossip registry.
+
+***
 
 # Transitions
 
@@ -208,6 +241,7 @@ Scans a dialogue sheet from included files, and adds it to the gossip registry.
 
 Initializes the transitions that gossip uses. This is run only once when the textbox appears, so initialize the transition variables here.
 
+***
 
 **`gossip_transition_in()`**
 
@@ -217,6 +251,8 @@ Initializes the transitions that gossip uses. This is run only once when the tex
 > Returns: Nothing
 
 The transition code for transitioning the textbox in. The transition is not finished until the `done` variable is declared `true`.
+
+***
 
 **`gossip_transition_out()`**
 
