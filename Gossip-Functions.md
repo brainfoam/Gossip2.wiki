@@ -1,6 +1,6 @@
 # Dialogue Logic
 
-## `gossip_start`
+**`gossip_start`**
 **Syntax: `gossip_start(dialogue_sheet, conversation_key)`**
 | parameter | type | description |
 | --------- | ---- | ----------- |
