@@ -1,5 +1,5 @@
 # Gossip Wiki
-* [Home][home]
+* [Quickstart Guide](https://github.com/brainfoam/Gossip2/wiki/Gossip-Quickstart-Guide)
 * [Technical documentation][techdocs]
 * [User manual][usermanual]
 
