@@ -1,4 +1,6 @@
 # Gossip Wiki
+* [Home](https://github.com/brainfoam/Gossip2/wiki)
+***
 * [Quickstart Guide](https://github.com/brainfoam/Gossip2/wiki/Gossip-Quickstart-Guide)
 > The quickstart guide is recommended for new users. Please also refer to the [Scribble documentation](https://github.com/JujuAdams/Scribble/wiki).
 ***
