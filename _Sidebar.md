@@ -1,4 +1,4 @@
-# My menu
+# Gossip Wiki
 * [Home][home]
 * [Technical documentation][techdocs]
 * [User manual][usermanual]
