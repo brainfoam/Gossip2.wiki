@@ -135,3 +135,69 @@ Turns an array of asset names into an array of their respective assets.
 > Returns: A cleaned string
 
 Turns a string with scribble commands into a clean string, free from any formatting or in-line bracket operations. ex: `__string_clean("Hello, [c_red]how are you?[/c]);` -> returns `"Hello, how are you?"`
+
+## `__string_split()`
+**Syntax: `__string_split(str)`**
+| parameter | type | description |
+| --------- | ---- | ----------- |
+| `str` | string | The string to split. |
+> Returns: An array of strings
+
+Splits a string into an array of strings, using `,` as a delimiter. 
+
+# Input
+
+## `gossip_process_input()`
+**Syntax: `gossip_process_input()`**
+| parameter | type | description |
+| --------- | ---- | ----------- |
+> Returns: Nothing
+
+Process input every frame when gossip is running. Change your controls here.
+
+
+# Setup
+
+## `gossip_reset_textbox_typewriter()`
+**Syntax: `gossip_reset_textbox_typewriter()`**
+| parameter | type | description |
+| --------- | ---- | ----------- |
+> Returns: Nothing
+
+Resets textbox variables when transitioning between states. 
+
+## `gossip_scan_dialogue_sheet(sheet_name)`
+**Syntax: `gossip_scan_dialogue_sheet()`**
+| parameter | type | description |
+| --------- | ---- | ----------- |
+| `sheet_name` | string | the name of the sheet to scan. Extension optional. |
+> Returns: Nothing
+
+Scans a dialogue sheet from included files, and adds it to the gossip registry.
+
+# Transitions
+
+## `gossip_init_transition()`
+**Syntax: `gossip_init_transition()`**
+| parameter | type | description |
+| --------- | ---- | ----------- |
+> Returns: Nothing
+
+Initializes the transitions that gossip uses. This is run only once when the textbox appears, so initialize the transition variables here.
+
+
+## `gossip_transition_in()`
+**Syntax: `gossip_transition_in()`**
+| parameter | type | description |
+| --------- | ---- | ----------- |
+> Returns: Nothing
+
+The transition code for transitioning the textbox in. The transition is not finished until the `done` variable is declared `true`.
+
+## `gossip_transition_out()`
+**Syntax: `gossip_transition_out()`**
+| parameter | type | description |
+| --------- | ---- | ----------- |
+> Returns: Nothing
+
+The transition code for transitioning the textbox out. The transition is not finished until the `done` variable is declared `true`.
