@@ -95,3 +95,43 @@ Finds the name of a dialogue sheet given its index in the lookup table. Implemen
 > Returns: Nothing
 
 Draws a tiled window on the screen. If the given height and width are less than 2/3rd's of the sprite's width or height, they are locked to that value. 
+
+# Helpers
+
+## `__bracket`
+**Syntax: `__bracket(str)`**
+| parameter | type | description |
+| --------- | ---- | ----------- |
+| `str` | string | The string to encase in brackets. |
+> Returns: The string parameter encased in brackets
+
+Encases a string in brackets.
+
+## `__lerp_snap`
+**Syntax: `__lerp_snap(from, to, lerp_amt)`**
+| parameter | type | description |
+| --------- | ---- | ----------- |
+| `from` | real | The starting value. |
+| `to` | real | The goal value. |
+| `lerp_amt` | real | The interpolation factor. |
+> Returns: A linearly interpolated value
+
+Like a normal `lerp()` function, except it takes into account a threshold of .01 to snap graphics in place and move along state machines.
+
+## `__string_array_to_asset_array()`
+**Syntax: `__string_array_to_asset_array(strarr)`**
+| parameter | type | description |
+| --------- | ---- | ----------- |
+| `strarr` | array | The starting value. |
+> Returns: An array of assets
+
+Turns an array of asset names into an array of their respective assets.
+
+## `__string_clean()`
+**Syntax: `__string_clean(str)`**
+| parameter | type | description |
+| --------- | ---- | ----------- |
+| `str` | string | The string to clean. |
+> Returns: A cleaned string
+
+Turns a string with scribble commands into a clean string, free from any formatting or in-line bracket operations. ex: `__string_clean("Hello, [c_red]how are you?[/c]);` -> returns `"Hello, how are you?"`
